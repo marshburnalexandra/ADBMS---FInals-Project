@@ -1,0 +1,9 @@
+type1,pokemon_count,average_total_stats,strongest_total_stats
+Fire,5,379.4,534
+Water,4,392.3,530
+Grass,3,416.0,525
+Normal,3,295.0,325
+Electric,2,402.5,485
+Bug,1,195.0,195
+Ghost,1,500.0,500
+Psychic,1,680.0,680
